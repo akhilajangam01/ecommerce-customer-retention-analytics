@@ -1,41 +1,3 @@
-## Power BI Dashboard – Sales Performance & Customer Segmentation
-
-### Project Overview
-Developed an interactive Power BI dashboard to analyze e-commerce sales performance, customer retention, and customer segmentation using RFM (Recency, Frequency, Monetary) analysis.
-
-### Tools Used
-- Power BI Desktop
-- DAX
-- SQL
-- Python (Pandas)
-- Excel Power Query
-- GitHub
-
-### Dashboard 1: Sales Overview
-- Total Revenue: 10.67M
-- Total Orders: Approximately 20K
-- Total Customers: Approximately 4K
-- Average Order Value: 534.40
-- Monthly revenue trends
-- Revenue forecasting
-- Country-based filtering
-
-### Dashboard 2: Customer Segmentation & RFM Analysis
-- Calculated Recency, Frequency, and Monetary metrics.
-- Created RFM scores to categorize customers.
-- Identified five customer segments: VIP, Loyal, Regular, New, and At Risk.
-- Visualized customer counts and revenue by segment.
-- Analyzed high-value customer groups.
-
-### Key Insights
-- VIP customers generated the highest revenue.
-- Regular customers represented the largest customer segment.
-- Monthly revenue showed fluctuations and periods of strong growth.
-- RFM analysis helped identify opportunities for customer retention and targeted marketing.
-
-### Deliverables
-- `Ecommerce_Sales_Analytics.pbix` – Interactive Power BI report
-- `Ecommerce_Sales_Dashboard.pdf` – Dashboard export
 # E-Commerce Customer Retention & Sales Performance Analytics
 
 ## Project Overview
@@ -108,37 +70,69 @@ The proposed analytical model will use:
 - DimProduct (1) -> (*) FactSales
 - DimDate (1) -> (*) FactSales
 
-## Planned Analysis
+## Analytics Workflow
 
-Future analysis will include:
+1. Profile and clean transactions using Excel Power Query and Python.
+2. Analyze revenue, invoices and repeat purchase behavior using SQL.
+3. Segment customers using Recency, Frequency and Monetary (RFM) analysis.
+4. Build Power BI Sales Overview and Customer Segmentation dashboard pages.
+5. Review data quality and communicate results in the executive presentation.
 
-- Customer retention
-- Repeat purchase behavior
-- Customer segmentation
-- Monthly revenue trends
-- Revenue velocity
-- Product performance
-- Country performance
-- Average order value
-- Purchase frequency
-- Returns and cancellations
+## Key Results
+
+Historical period: December 1, 2010 – December 9, 2011. Results reported in the November 2026 executive presentation.
+
+| KPI | Result |
+|---|---:|
+| Cleaned transaction lines | 392,692 |
+| Distinct stock codes | 3,665 |
+| Recorded revenue | £8,887,209 |
+| Distinct invoices | 18,532 |
+| Distinct customers | 4,338 |
+| Average invoice value | £479.56 |
+| Repeat purchase rate | 65.6% |
+| VIP revenue share | 64.6% |
+| At Risk customer share | 35.9% |
+| November 2011 revenue | £1.16M |
+
+## Customer Segmentation and Recommendations
+
+RFM segments include VIP, Loyal, At Risk and Regular customers. VIP customers (942) generated approximately £5.74M; 1,556 At Risk customers generated approximately £923k historically. Prioritize VIP retention, controlled win-back experiments and seasonal inventory planning.
+
+## Power BI Dashboards
+
+- Sales Overview: revenue, orders, customers, average order value and monthly revenue trends.
+- Customer Segmentation: customer groups based on RFM analysis.
 
 ## Project Structure
 
-01_Raw_Data - Original source dataset
+| Folder | Contents |
+|---|---|
+| 01_Raw_Data | Source dataset or source documentation |
+| 02_Cleaned_Data | Cleaned datasets |
+| 03_Python | Python analysis and validation scripts |
+| 04_SQL | SQL scripts |
+| 05_PowerBI | Power BI dashboard files and DAX dictionary |
+| 06_Documentation | Analysis scope, reports and executive presentation |
+| 07_Screenshots | Project evidence and output screenshots |
 
-02_Cleaned_Data - Cleaned datasets
+## Reproducing the Analysis
 
-03_Python - Python analysis scripts
+Obtain the source dataset, follow the cleaning workflow, run the Python and SQL analyses using the relevant database environment, and open the Power BI report in Power BI Desktop. Update local data source paths as necessary. Verify KPI totals against the executive presentation.
 
-04_SQL - SQL scripts
+## Limitations
 
-05_PowerBI - Power BI dashboard files
+- The data is historical; results are not current business performance.
+- RFM segments do not represent predicted churn probabilities.
+- December 2011 is partial and is excluded from the full-month revenue comparison.
+- Discount and margin fields were unavailable in the executive report source data; profitability and promotional effectiveness cannot be inferred from revenue alone.
+- One historical year cannot establish recurring seasonality.
+- The proposed dimensional model above should be verified against the implemented Power BI model.
 
-06_Documentation - Analysis scope and project documentation
+## Project Status
 
-07_Screenshots - Project evidence and output screenshots
+Data preparation, sales analysis, RFM segmentation, dashboard development and executive presentation are documented. Final repository organization and verification of the actual DAX expressions are the remaining publication tasks.
 
-## Current Status
+## Author
 
-Week 1 dataset acquisition, initial data inspection, relationship design, and analysis scope definition completed.
+Akhila Jangam
