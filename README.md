@@ -108,17 +108,28 @@ RFM segments include VIP, Loyal, At Risk and Regular customers. VIP customers (9
 
 | Folder | Contents |
 |---|---|
-| 01_Raw_Data | Source dataset or source documentation |
-| 02_Cleaned_Data | Cleaned datasets |
-| 03_Python | Python analysis and validation scripts |
-| 04_SQL | SQL scripts |
-| 05_PowerBI | Power BI dashboard files and DAX dictionary |
-| 06_Documentation | Analysis scope, reports and executive presentation |
-| 07_Screenshots | Project evidence and output screenshots |
+| [01_Raw_Data](01_Raw_Data/) | Source input instructions |
+| [02_Cleaned_Data](02_Cleaned_Data/) | Published cleaned sample |
+| [03_Python](03_Python/) | Python, notebook and RFM outputs |
+| [04_SQL](04_SQL/) | SQL scripts and query runners |
+| [04_Validation_Reports](04_Validation_Reports/) | Validation summary |
+| [05_PowerBI](05_PowerBI/) | Dashboard versions, PDF and DAX dictionary |
+| [06_Documentation](06_Documentation/) | Reports, executive presentation and business charts |
+| [07_Screenshots](07_Screenshots/) | Screenshots and analysis charts |
+| [08_Discount_Analysis](08_Discount_Analysis/) | Simulated discount and campaign results |
+
+## Key Deliverables
+
+- [Power BI dashboard](05_PowerBI/Ecommerce_Sales_Analytics.pbix)
+- [DAX measures dictionary](05_PowerBI/DAX_Measures_Dictionary.md)
+- [Executive presentation](06_Documentation/Ecommerce_Executive_Presentation.pdf)
+- [Business analysis report](06_Documentation/Final_Business_Analysis_Report.md)
+- [Customer retention SQL](04_SQL/customer_retention_analysis.sql)
+- [RFM analysis](03_Python/rfm_analysis.py)
 
 ## Reproducing the Analysis
 
-Obtain the source dataset, follow the cleaning workflow, run the Python and SQL analyses using the relevant database environment, and open the Power BI report in Power BI Desktop. Update local data source paths as necessary. Verify KPI totals against the executive presentation.
+See [Reproduction notes](06_Documentation/Reproduction_Notes.md) for dependencies and execution order. The full source workbook and cleaned transaction file are not included; the published sample cannot reproduce full historical KPIs. Power BI refresh may require updating local data source paths.
 
 ## Limitations
 
@@ -131,7 +142,7 @@ Obtain the source dataset, follow the cleaning workflow, run the Python and SQL 
 
 ## Project Status
 
-Data preparation, sales analysis, RFM segmentation, dashboard development and executive presentation are documented. Final repository organization and verification of the actual DAX expressions are the remaining publication tasks.
+Data preparation, sales analysis, RFM segmentation, dashboard development and executive presentation are documented. The organized package includes the supplied DAX expressions and existing project outputs. Full-data execution and Power BI refresh have not been independently verified.
 
 ## Author
 
